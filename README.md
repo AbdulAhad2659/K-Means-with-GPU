@@ -6,7 +6,7 @@
 - GPU (CuPy vectorized)
 - GPU (Numba CUDA kernels with blockwise reduction)
 
-This README explains every part of the code in detail and gives background on CuPy vs Numba, how the GPU kernels map to hardware, performance considerations, debugging tips, and step-by-step instructions to run, reproduce, and extend the project. Use it as lecture notes, a handout, or developer documentation.
+This README explains every part of the code in detail and gives background on CuPy vs Numba, how the GPU kernels map to hardware, performance considerations, debugging tips, and step-by-step instructions to run, reproduce, and extend the project.
 
 ---
 
@@ -235,6 +235,3 @@ pip install pynvjitlink-cu12
 - RAPIDS cuML — GPU-accelerated ML algorithms.  
 - NVIDIA Nsight Systems / Nsight Compute — profiling tools for CUDA.
 
----
-
-**End of README**
